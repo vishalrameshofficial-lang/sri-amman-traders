@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# local env files (never commit secrets)
+.env
+.env*.local
+.env.production
+
+# local private file storage & logs
+/storage/
+*.log
+
+# generated test artifacts (PDF/XLSX samples from npm run test:workflow)
+/test-output/
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+.vercel
+*.tsbuildinfo
